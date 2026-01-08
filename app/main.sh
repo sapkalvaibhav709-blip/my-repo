@@ -1,6 +1,4 @@
-#!/bin/bash
-
-echo "Container started successfully"
+#!/bin/sh
 
 while true; do
   echo "running..."
