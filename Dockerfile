@@ -2,7 +2,7 @@ FROM ubuntu:latest
 
 WORKDIR /app
 
-COPY main.sh /app/main.sh
+COPY /app/main.sh /app/main.sh
 
 RUN apt-get update && apt-get install -y dos2unix \
     && dos2unix /app/main.sh \
